@@ -1,0 +1,58 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  math-tests:
+    name: Math tests (${{ matrix.name }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: GCC
+            os: ubuntu-latest
+            cxx: g++
+          - name: Clang
+            os: ubuntu-latest
+            cxx: clang++
+          - name: MSVC
+            os: windows-latest
+            cxx: ""
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Configure
+        shell: bash
+        run: |
+          if [ -n "${{ matrix.cxx }}" ]; then export CXX=${{ matrix.cxx }}; fi
+          cmake -S Tests -B build -DCMAKE_BUILD_TYPE=Release
+
+      - name: Build
+        run: cmake --build build --config Release
+
+      - name: Test
+        run: ctest --test-dir build -C Release --output-on-failure
+
+  plugin-files:
+    name: Plugin descriptor and headers
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: CombatFeel.uplugin is valid JSON
+        run: python3 -c "import json; json.load(open('CombatFeel.uplugin', encoding='utf-8'))"
+
+      - name: Every source file carries the license header
+        run: |
+          missing=$(grep -rL "Licensed under the MIT License" Source Tests --include='*.h' --include='*.cpp' --include='*.cs' --include='*.txt' || true)
+          if [ -n "$missing" ]; then echo "Missing header:"; echo "$missing"; exit 1; fi
+
+      - name: Math headers stay free of engine includes
+        run: |
+          if grep -rnE '#include "(CoreMinimal|Engine/|GameFramework/|UObject/)' Source/CombatFeel/Public/CombatMath; then
+            echo "CombatMath/ must not depend on Unreal headers"; exit 1
+          fi

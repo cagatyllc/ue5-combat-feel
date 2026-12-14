@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" role="img" aria-label="Hit reaction sides: front, right, back and left quarters around the victim">
+<title>Hit reaction sides: front, right, back and left quarters around the victim</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0d1117"/>
+    <stop offset="1" stop-color="#161b2e"/>
+  </linearGradient>
+</defs>
+<rect width="900" height="420" rx="16" fill="url(#bg)"/>
+<rect x="0.5" y="0.5" width="899" height="419" rx="16" fill="none" stroke="#2a3350"/>
+<text x="40" y="44" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="start">Hit reactions by side</text>
+<path d="M250,215 L143.9,108.9 A150,150 0 0 1 356.1,108.9 Z" fill="#ff5c5c" fill-opacity="0.16" stroke="#ff5c5c" stroke-opacity="0.6"/><text x="250" y="120" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#ff5c5c" text-anchor="middle">Front</text>
+<path d="M250,215 L356.1,108.9 A150,150 0 0 1 356.1,321.1 Z" fill="#f2cc60" fill-opacity="0.16" stroke="#f2cc60" stroke-opacity="0.6"/><text x="350" y="220" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#f2cc60" text-anchor="middle">Right</text>
+<path d="M250,215 L356.1,321.1 A150,150 0 0 1 143.9,321.1 Z" fill="#86A8E7" fill-opacity="0.16" stroke="#86A8E7" stroke-opacity="0.6"/><text x="250" y="323" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#86A8E7" text-anchor="middle">Back</text>
+<path d="M250,215 L143.9,321.1 A150,150 0 0 1 143.9,108.9 Z" fill="#91EAE4" fill-opacity="0.16" stroke="#91EAE4" stroke-opacity="0.6"/><text x="150" y="220" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#91EAE4" text-anchor="middle">Left</text>
+<circle cx="250" cy="215" r="22" fill="#11182a" stroke="#e6edf3" stroke-width="2"/>
+<path d="M250,181 L259,197 L241,197 Z" fill="#e6edf3"/>
+<text x="418" y="83" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" font-weight="400" fill="#8b98b8" text-anchor="start">FrontArc = 90°</text>
+<text x="480" y="110" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#e6edf3" text-anchor="start">The attacker's position around the victim</text>
+<text x="480" y="134" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#8b98b8" text-anchor="start">picks one of four montages from the profile.</text>
+<text x="480" y="178" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" font-weight="400" fill="#91EAE4" text-anchor="start">GetHitSide(victim facing, to attacker)</text>
+<text x="480" y="222" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#e6edf3" text-anchor="start">· height is ignored, so jump attacks still read</text>
+<text x="480" y="246" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#e6edf3" text-anchor="start">· widen FrontArc if side reactions play too often</text>
+<text x="480" y="270" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#e6edf3" text-anchor="start">· an empty slot falls back to the Front montage</text>
+<text x="480" y="294" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#e6edf3" text-anchor="start">· knockback pushes along the blow, away from the attacker</text>
+</svg>

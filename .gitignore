@@ -1,0 +1,20 @@
+# Unreal build output, for when the repo sits inside a project's Plugins folder
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+
+# CMake test builds
+build/
+out/
+
+# Editors
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+.DS_Store
+
+# Node, only used to draw the README images
+node_modules/

@@ -1,0 +1,30 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "0.1.0",
+	"FriendlyName": "Combat Feel",
+	"Description": "Souls-like target lock-on, hit stop, trauma camera shake and directional hit reactions.",
+	"Category": "Gameplay",
+	"CreatedBy": "Çağatay Lüleci",
+	"CreatedByURL": "https://github.com/cagatyllc",
+	"DocsURL": "https://github.com/cagatyllc/ue5-combat-feel",
+	"MarketplaceURL": "",
+	"SupportURL": "https://github.com/cagatyllc/ue5-combat-feel/issues",
+	"CanContainContent": false,
+	"IsBetaVersion": true,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "CombatFeel",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "Niagara",
+			"Enabled": true
+		}
+	]
+}
